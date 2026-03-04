@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze Xiaohongshu"
+  short_description: "Scrape a Xiaohongshu account and report insights"
+  default_prompt: "Use $analyze-xiaohongshu to analyze a Xiaohongshu account and generate a 7-dimension report."
